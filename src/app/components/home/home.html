@@ -1,0 +1,36 @@
+<h1>Seja bem vindo ao curso de Angular</h1>
+
+<h4 class="text-danger">{{anuncio}}</h4>
+
+<div class="row">
+    <div class="col">
+        <app-card-produto 
+            [foto]="foto"
+            [nomeProduto]="nomeProduto"
+            [promocao]="promocao"
+            [idProduto]="idProduto"
+            [dataValidade]="dataValidade"
+            [precoProduto]="precoProduto"
+        ></app-card-produto>
+    </div>
+    <div class="col">
+       <app-card-produto
+          foto="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/SE_Palmeiras_2025_crest.png/250px-SE_Palmeiras_2025_crest.png"
+          nomeProduto="Viagem a natureza"
+          [promocao]="true"
+          [idProduto]="15"
+          dataValidade="2024-12-31"
+          [precoProduto]="1200.00"
+        ></app-card-produto>
+    </div>
+        <div class="col">
+       <app-card-produto
+          foto="https://lojapalmeiras.vtexassets.com/arquivos/ids/190217-800-auto?v=638804071626600000&width=800&height=auto&aspect=true"
+          nomeProduto="Bakugou eu estou aqui!"
+          [promocao]="false"
+          [idProduto]="16"
+          dataValidade="2026-05-28"
+          [precoProduto]="12000.00"
+        ></app-card-produto>
+    </div>
+</div>
